@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="calculator.css">
+        <style>
+            main{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            main .calculator{
+                width:30vw;
+                height: 40vh;
+                border: 4px solid rgb(14, 14, 22);
+            }
+            main .calculator .display input[type=text]{
+                width: 100%;
+                height: 10vh;
+                box-sizing: border-box;
+                border: 2px solid rgb(157, 157, 201);
+                background-color: rgb(92, 92, 198);
+            }
+            main .calculator .buttons{
+                display:grid;
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                height: 30vh;
+                width: 30vw;
+            }
+            main .calculator .buttons button:hover{
+                background-color: rgb(146, 237, 207);
+                /*font-size: medium;*/
+                border: none;
+            }
+            main .calculator .buttons button:active{
+                background-color: rgb(160, 83, 83);
+
+            }
+            h1{
+                height: 7vh;
+                padding-left: 2px ;
+                padding-top: 9px;
+        
+            }
+            
+        </style>
+    </head>
+    <body>
+        <script src="event_handling.js" defer></script>
+        <center>
+            <h1 style="color: rgb(233, 150, 42);border: 50px;border: radius 20px;background-color:rgb(16, 16, 17);">CALCULATOR</h1>
+        </center>
+        <main>
+            <div class="calculator">
+                <div class="display">
+                    <input type="text" id="A1">
+                </div>
+                <div class="buttons">
+                    <button class="button">AC</button>
+                    <button class="button">()</button>
+                    <button class="button">%</button>
+                    <button class="button">/</button>
+                    <button class="button">7</button>
+                    <button class="button">8</button>
+                    <button class="button">9</button>
+                    <button class="button">*</button>
+                    <button class="button">4</button>
+                    <button class="button">5</button>
+                    <button class="button">6</button>
+                    <button class="button">-</button>
+                    <button class="button">1</button>
+                    <button class="button">2</button>
+                    <button class="button">3</button>
+                    <button class="button">+</button>
+                    <button class="button">0</button>
+                    <button class="button">.</button>
+                    <button class="button">DEL</button>
+                    <button class="button">=</button>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
